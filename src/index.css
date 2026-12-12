@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Faz o Tailwind entender o modo escuro pela classe "dark" no <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Cores e fontes do projeto (a gente usa assim: bg-agua, text-tinta...) */
+@theme {
+  --color-agua: #0e7c86;
+  --color-agua-escura: #0a5961;
+  --color-sol: #f2b544;
+  --color-tinta: #10303a;
+  --color-nevoa: #f1f7f6;
+  --color-noite: #071a21;
+  --color-noite-card: #0e2a33;
+  --font-titulo: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-texto: "Figtree", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-texto);
+  background-color: var(--color-nevoa);
+  color: var(--color-tinta);
+}
+
+.dark body {
+  background-color: var(--color-noite);
+  color: #e6f1f0;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-titulo);
+}
