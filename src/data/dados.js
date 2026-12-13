@@ -7,6 +7,12 @@ export const tecnologias = [
   'Design Thinking',
 ]
 
+export const areasDeInteresse = [
+  'Cibersegurança',
+  'Sistemas embarcados',
+  'Robótica',
+]
+
 export const projetos = [
   {
     id: 'clinica',
