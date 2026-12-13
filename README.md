@@ -2,7 +2,7 @@
 
 Projeto final da disciplina de Desenvolvimento de Interfaces Dinâmicas e Reativas.
 
-**Site no ar:** https://SEU-SITE.vercel.app
+**Site no ar:** https://portfolio-vanessa-lotr.netlify.app/
 
 ## Descrição
 
