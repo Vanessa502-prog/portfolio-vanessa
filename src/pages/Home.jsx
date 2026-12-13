@@ -1,7 +1,7 @@
 import Button from '../components/Button.jsx'
 import Card from '../components/Card.jsx'
 import Tag from '../components/Tag.jsx'
-import { tecnologias } from '../data/dados.js'
+import { tecnologias, areasDeInteresse } from '../data/dados.js'
 
 function Home() {
   return (
@@ -9,7 +9,7 @@ function Home() {
       <section className="bg-linear-to-b from-agua/15 to-transparent dark:from-agua/25">
         <div className="mx-auto max-w-6xl px-5 pb-20 pt-14 md:pt-20">
           <p className="mb-3 font-medium text-agua-escura dark:text-sol">
-            Portfólio · CEUMA
+            Estudante de Engenharia da Computação · CEUMA
           </p>
           <h1 className="text-5xl font-extrabold leading-tight sm:text-6xl">
             Vanessa Rodrigues Lima
@@ -26,10 +26,22 @@ function Home() {
             </Button>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-2">
-            {tecnologias.map((tec) => (
-              <Tag key={tec}>{tec}</Tag>
-            ))}
+          <div className="mt-8">
+            <p className="mb-2 text-sm font-semibold">Tecnologias</p>
+            <div className="flex flex-wrap gap-2">
+              {tecnologias.map((tec) => (
+                <Tag key={tec}>{tec}</Tag>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-6">
+            <p className="mb-2 text-sm font-semibold">Áreas de interesse</p>
+            <div className="flex flex-wrap gap-2">
+              {areasDeInteresse.map((area) => (
+                <Tag key={area}>{area}</Tag>
+              ))}
+            </div>
           </div>
         </div>
       </section>
