@@ -9,8 +9,9 @@ export const tecnologias = [
 
 export const areasDeInteresse = [
   'Cibersegurança',
-  'Sistemas embarcados',
-  'Robótica',
+  'Sistemas embarcados/IoT',
+  'Engenharia de dados',
+  'Machine Learning / MLOps',
 ]
 
 export const projetos = [
